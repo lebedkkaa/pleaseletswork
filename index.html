@@ -258,10 +258,9 @@ a{color:inherit;text-decoration:none}button{font:inherit}::selection{background:
 <div>
 <p>Буду рада обсудить, какие задачи сейчас актуальны для команды и где мой опыт может пригодиться.</p>
 <div class="contact-list">
-<a href="mailto:katya22lebedeva03@mail.ru">katya22lebedeva03@mail.ru ↗</a>
-<a href="tel:+79216471938">+7 921 647-19-38 ↗</a>
-<a href="https://www.instagram.com/lebedkkaa?knvt=ZmxpNWhzbWpwYzFu&amp;utm_source=qr" rel="noopener noreferrer" target="_blank">Instagram / Telegram: @lebedkkaa ↗</a>
-<a href="https://www.nobody.solutions/" rel="noopener" target="_blank">nobody.solutions ↗</a>
+<a href="mailto:katya22lebedeva03@mail.ru">katya22lebedeva03@mail.ru</a>
+<a href="tel:+79216471938">+7 921 647-19-38</a>
+<a href="https://www.instagram.com/lebedkkaa?knvt=ZmxpNWhzbWpwYzFu&amp;utm_source=qr" rel="noopener noreferrer" target="_blank">Instagram / Telegram: @lebedkkaa</a>
 </div>
 <div class="actions">
 <button class="btn" id="copyContact" style="border-color:#aaa9a3;color:#efeee9">скопировать контакты</button>
@@ -298,7 +297,7 @@ document.querySelectorAll('.expand').forEach(button => button.addEventListener('
 }));
 const toast = document.getElementById('toast');
 document.getElementById('copyContact').addEventListener('click', async () => {
-  const text = 'Екатерина Лебедева\nkatya22lebedeva03@mail.ru\n+7 921 647-19-38\nInstagram / Telegram: @lebedkkaa — https://www.instagram.com/lebedkkaa?knvt=ZmxpNWhzbWpwYzFu&utm_source=qr\nhttps://www.nobody.solutions/';
+ const text = 'Екатерина Лебедева\nkatya22lebedeva03@mail.ru\n+7 921 647-19-38\nInstagram / Telegram: @lebedkkaa — https://www.instagram.com/lebedkkaa?knvt=ZmxpNWhzbWpwYzFu&utm_source=qr';
   try {
     await navigator.clipboard.writeText(text);
     toast.textContent = 'контакты скопированы';
